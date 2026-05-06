@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visitor Information — NJ Comic Book Shows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">NJ<span>Comic</span>Shows</a>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown"><a href="#">Shows ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="clifton.html">Clifton</a></li>
+            <li><a href="wayne.html">Wayne</a></li>
+            <li><a href="oldbridge.html">Old Bridge</a></li>
+            <li><a href="kubert.html">Kubert School</a></li>
+          </ul>
+        </li>
+        <li><a href="dealers.html">Dealers</a></li>
+        <li><a href="customers.html" class="active">Visitors</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="show-hero" style="background: linear-gradient(135deg, #0D0D0D 60%, #1a0d00);">
+    <div class="show-hero-inner">
+      <div class="show-hero-eyebrow">NJ Comic Book Shows · Plan Your Visit</div>
+      <h1>Visitor <span style="color:var(--red);">Information</span></h1>
+      <div class="show-hero-meta">
+        <div class="show-meta-pill"><span class="pill-icon">🎟️</span> $5 Admission</div>
+        <div class="show-meta-pill"><span class="pill-icon">👧</span> Kids Under 12: Free</div>
+        <div class="show-meta-pill"><span class="pill-icon">🕙</span> 10:00 AM – 3:00 PM</div>
+        <div class="show-meta-pill"><span class="pill-icon">👨‍👩‍👧</span> All Ages Welcome</div>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding: 5rem 2rem; max-width: 1160px; margin: 0 auto;">
+
+    <div style="display:grid;grid-template-columns:1fr 320px;gap:3rem;align-items:start;">
+      <div class="show-content">
+
+        <h2>Admission & Hours</h2>
+        <p><strong>$5.00 at the door</strong> — no pre-purchase necessary. Kids under 12 are always free. Cash is preferred, though some shows may accept card.</p>
+        <p>All shows run <strong>10:00 AM to 3:00 PM</strong>. Doors open promptly at 10 — arrive early for the best selection before the crowds.</p>
+
+        <h2>What You'll Find</h2>
+        <p>Dozens of dealers set up with thousands of comics spanning every major publisher: <strong>Marvel, DC, Image, Dark Horse, Valiant, IDW, Archie, Boom!, Dynamite, Mad Cave</strong>, and many independent publishers.</p>
+        <p>Beyond comics, look for:</p>
+        <ul style="margin:0.75rem 0 1rem 1.5rem;line-height:2;color:#555;">
+          <li>Original comic book art</li>
+          <li>Rare variant cover editions</li>
+          <li>Action figures and statues</li>
+          <li>Collectible cards</li>
+          <li>Back issues from every era</li>
+          <li>Graphic novels and trades</li>
+        </ul>
+
+        <h2>The Auction</h2>
+        <p>Every show features a live <strong>no-minimum-bid auction</strong> — one of our most popular traditions. Real collectors find real bargains. Come ready to bid and you might walk away with something special.</p>
+
+        <h2>Family Friendly</h2>
+        <p>Our shows are appropriate for all ages. Whether you're a lifelong collector or bringing your kids to their first comic show, you'll feel welcome. Your favorite comic book characters wear spandex all year long — feel free to come in costume.</p>
+
+        <h2>Selling Your Collection</h2>
+        <p>Have comics you're looking to sell? Many of our dealers buy as well as sell. Just bring your collection and walk the floor — or <a href="index.html#contact" style="color:var(--red);font-weight:600;">contact us in advance</a> and we'll point you in the right direction.</p>
+
+        <h2>Tips for First-Timers</h2>
+        <ul style="margin:0.75rem 0 1rem 1.5rem;line-height:2;color:#555;">
+          <li>Bring cash — most dealers prefer it</li>
+          <li>Arrive early for best selection</li>
+          <li>Bring a want list — dealers love helping you hunt</li>
+          <li>Don't skip the auction — you can find incredible deals</li>
+          <li>Ask dealers about their back issue boxes — hidden gems are everywhere</li>
+        </ul>
+
+      </div>
+
+      <aside class="show-sidebar">
+        <div class="sidebar-box">
+          <div class="sidebar-box-header">📅 Find a Show</div>
+          <div class="sidebar-box-body" style="display:flex;flex-direction:column;gap:0.75rem;">
+            <a href="clifton.html" style="display:flex;justify-content:space-between;align-items:center;font-family:var(--font-head);font-weight:600;font-size:0.9rem;color:var(--ink);padding:0.5rem 0;border-bottom:1px solid var(--light-gray);">Clifton <span style="color:var(--red);">→</span></a>
+            <a href="wayne.html" style="display:flex;justify-content:space-between;align-items:center;font-family:var(--font-head);font-weight:600;font-size:0.9rem;color:var(--ink);padding:0.5rem 0;border-bottom:1px solid var(--light-gray);">Wayne <span style="color:var(--red);">→</span></a>
+            <a href="oldbridge.html" style="display:flex;justify-content:space-between;align-items:center;font-family:var(--font-head);font-weight:600;font-size:0.9rem;color:var(--ink);padding:0.5rem 0;border-bottom:1px solid var(--light-gray);">Old Bridge <span style="color:var(--red);">→</span></a>
+            <a href="kubert.html" style="display:flex;justify-content:space-between;align-items:center;font-family:var(--font-head);font-weight:600;font-size:0.9rem;color:var(--ink);padding:0.5rem 0;">Kubert School <span style="color:var(--red);">→</span></a>
+          </div>
+        </div>
+        <div class="sidebar-box">
+          <div class="sidebar-box-header">💡 Quick Facts</div>
+          <div class="sidebar-box-body">
+            <strong>Admission:</strong> $5 at the door<br>
+            <strong>Kids under 12:</strong> Free<br>
+            <strong>Hours:</strong> 10 AM – 3 PM<br>
+            <strong>Parking:</strong> Free at all shows<br>
+            <strong>Ages:</strong> All ages, family-friendly<br>
+            <strong>Cash:</strong> Preferred<br>
+            <strong>Costumes:</strong> Always welcome 🦸
+          </div>
+        </div>
+        <div class="sidebar-box">
+          <div class="sidebar-box-header">📞 Questions?</div>
+          <div class="sidebar-box-body">
+            <a href="tel:2012475091" style="color:var(--red);font-family:var(--font-head);font-weight:700;">201.247.5091</a><br>
+            <small>8:00 AM – 10:00 PM daily</small><br><br>
+            <a href="mailto:pugprdctns@aol.com" style="color:var(--red);">pugprdctns@aol.com</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand"><div class="footer-logo">NJComicShows</div><p>Pug Productions — running NJ's best comic book shows since 1991. 700+ shows and counting.</p></div>
+        <div class="footer-links"><strong>Shows</strong><a href="clifton.html">Clifton</a><a href="wayne.html">Wayne</a><a href="oldbridge.html">Old Bridge</a><a href="kubert.html">Kubert School</a></div>
+        <div class="footer-links"><strong>Info</strong><a href="dealers.html">Dealer Info</a><a href="customers.html">Visitor Info</a><a href="index.html#contact">Contact</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Pug Productions · NJ Comic Book Shows</span><span>Made with ❤️ for comic fans everywhere</span></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

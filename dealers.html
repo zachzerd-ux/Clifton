@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dealer Information — NJ Comic Book Shows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">NJ<span>Comic</span>Shows</a>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li class="dropdown"><a href="#">Shows ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="clifton.html">Clifton</a></li>
+            <li><a href="wayne.html">Wayne</a></li>
+            <li><a href="oldbridge.html">Old Bridge</a></li>
+            <li><a href="kubert.html">Kubert School</a></li>
+          </ul>
+        </li>
+        <li><a href="dealers.html" class="active">Dealers</a></li>
+        <li><a href="customers.html">Visitors</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="show-hero" style="background: linear-gradient(135deg, #0D0D0D 70%, #1a1200);">
+    <div class="show-hero-inner">
+      <div class="show-hero-eyebrow">NJ Comic Book Shows · Sell at Our Shows</div>
+      <h1>Dealer <span style="color:var(--yellow);">Information</span></h1>
+      <div class="show-hero-meta">
+        <div class="show-meta-pill"><span class="pill-icon">🪑</span> Tables from $80</div>
+        <div class="show-meta-pill"><span class="pill-icon">🎨</span> Creators: Free Setup</div>
+        <div class="show-meta-pill"><span class="pill-icon">📅</span> Monthly Shows</div>
+        <div class="show-meta-pill"><span class="pill-icon">📞</span> 201.247.5091</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="dealers-section">
+
+    <div class="section-tag">Table Pricing</div>
+    <h2 class="section-title">Reserve Your Table</h2>
+    <p style="font-size:1rem;line-height:1.8;color:#555;margin-bottom:2rem;max-width:700px;">All tables are 8-foot standard tables. The show organizer reserves the right to determine table layout. We run shows monthly — reserve in advance to guarantee your spot.</p>
+
+    <table class="dealer-table">
+      <thead>
+        <tr>
+          <th>Location</th>
+          <th>Table Price</th>
+          <th>Typical Dates</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Clifton</strong> — Clifton Rec Center</td>
+          <td><strong>$90</strong> / table</td>
+          <td>Monthly (check schedule)</td>
+          <td>Our most established show. High traffic.</td>
+        </tr>
+        <tr>
+          <td><strong>Wayne</strong></td>
+          <td><strong>$90</strong> / table</td>
+          <td>Monthly (check schedule)</td>
+          <td>Passaic County. Strong collector community.</td>
+        </tr>
+        <tr>
+          <td><strong>Old Bridge</strong></td>
+          <td><strong>$80</strong> / table</td>
+          <td>Monthly (check schedule)</td>
+          <td>Middlesex County location.</td>
+        </tr>
+        <tr>
+          <td><strong>Kubert School</strong> — Dover</td>
+          <td>TBA</td>
+          <td>NEW — dates TBA</td>
+          <td>Inaugural show at a legendary venue. Inquire early.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="background:var(--yellow);border:3px solid var(--black);padding:1.25rem 1.75rem;box-shadow:var(--shadow);margin-bottom:3rem;max-width:700px;">
+      <strong style="font-family:var(--font-head);font-size:0.95rem;text-transform:uppercase;letter-spacing:0.05em;">🎨 Artists & Creators — Free Setup</strong>
+      <p style="margin-top:0.5rem;font-size:0.95rem;line-height:1.7;">We actively encourage comic book creators and publishers to set up at our shows at <strong>no charge</strong> — providing there is space available. Past guests have included Fernando Ruiz, Chris Eliopoulos, Buddy Scalera, Don Heck, Dick Ayers, Don McGregor, Pronto Comics, and many others.</p>
+    </div>
+
+    <div class="dealer-form-section">
+      <div class="section-tag">Reserve a Spot</div>
+      <h2 class="section-title">Dealer Inquiry Form</h2>
+      <p style="font-size:1rem;color:#555;margin-bottom:1.5rem;max-width:600px;">Fill out the form below and we'll get back to you to confirm your table. You can also call us at <strong>201.247.5091</strong> (8 AM – 10 PM) or email <strong>pugprdctns@aol.com</strong>.</p>
+
+      <form class="dealer-form" onsubmit="handleDealerForm(event)">
+        <input type="text" placeholder="Your Name *" required />
+        <input type="email" placeholder="Email Address *" required />
+        <input type="tel" placeholder="Phone Number" />
+        <select required>
+          <option value="">Select Show Location *</option>
+          <option>Clifton — $90/table</option>
+          <option>Wayne — $90/table</option>
+          <option>Old Bridge — $80/table</option>
+          <option>Kubert School — TBA (inquire)</option>
+          <option>Multiple locations</option>
+        </select>
+        <input type="text" placeholder="Preferred Date(s)" />
+        <input type="number" placeholder="Number of Tables Needed" min="1" max="10" />
+        <select class="full">
+          <option value="">I am a... *</option>
+          <option>Comic Book Dealer</option>
+          <option>Comic Book Creator / Artist</option>
+          <option>Publisher</option>
+          <option>Collectibles Dealer</option>
+          <option>Other</option>
+        </select>
+        <textarea class="full" placeholder="Describe what you'll be selling or displaying..." rows="4"></textarea>
+        <div class="full">
+          <button type="submit" class="btn btn-primary btn-lg">Submit Inquiry</button>
+          <div id="dealerFormSuccess" class="form-success" style="margin-top:1rem;">✅ Thanks! We'll reach out to confirm your table soon.</div>
+        </div>
+      </form>
+    </div>
+
+    <div style="margin-top:4rem;padding:2rem;border:3px solid var(--light-gray);background:var(--off-white);">
+      <h3 style="font-family:var(--font-head);font-size:1rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.75rem;">📦 Have a Collection to Sell?</h3>
+      <p style="font-size:0.95rem;line-height:1.8;color:#555;">If you have a personal comic collection you'd like to sell, our dealers are always interested. Call us at <a href="tel:2012475091" style="color:var(--red);font-weight:600;">201.247.5091</a> and we'll connect you with the right people at the show.</p>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand"><div class="footer-logo">NJComicShows</div><p>Pug Productions — running NJ's best comic book shows since 1991. 700+ shows and counting.</p></div>
+        <div class="footer-links"><strong>Shows</strong><a href="clifton.html">Clifton</a><a href="wayne.html">Wayne</a><a href="oldbridge.html">Old Bridge</a><a href="kubert.html">Kubert School</a></div>
+        <div class="footer-links"><strong>Info</strong><a href="dealers.html">Dealer Info</a><a href="customers.html">Visitor Info</a><a href="index.html#contact">Contact</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Pug Productions · NJ Comic Book Shows</span><span>Made with ❤️ for comic fans everywhere</span></div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

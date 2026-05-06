@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NJ Comic Book Shows — 30+ Years of Comics in NJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">NJ<span>Comic</span>Shows</a>
+      <button class="nav-toggle" onclick="toggleNav()">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Shows ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="clifton.html">Clifton</a></li>
+            <li><a href="wayne.html">Wayne</a></li>
+            <li><a href="oldbridge.html">Old Bridge</a></li>
+            <li><a href="kubert.html">Kubert School</a></li>
+          </ul>
+        </li>
+        <li><a href="dealers.html">Dealers</a></li>
+        <li><a href="customers.html">Visitors</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-halftone"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Est. 1991 · 700+ Shows</div>
+      <h1 class="hero-title">New Jersey's<br><span class="hero-accent">Comic Book</span><br>Convention</h1>
+      <p class="hero-sub">Monthly shows across North Jersey — dealers, collectors, artists, and fans since November 1991. Nobody comes close.</p>
+      <div class="hero-buttons">
+        <a href="clifton.html" class="btn btn-primary">Next Show: Clifton →</a>
+        <a href="dealers.html" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero-panel-art">
+      <div class="panel panel-1">
+        <span class="panel-label">POW!</span>
+        <p>Marvel · DC · Image · Dark Horse · Valiant · IDW · Archie</p>
+      </div>
+      <div class="panel panel-2">
+        <span class="panel-emoji">💥</span>
+        <p>Rare Back Issues &amp; New Releases</p>
+      </div>
+      <div class="panel panel-3">
+        <span class="panel-emoji">🎨</span>
+        <p>Original Art · Variant Covers · Action Figures</p>
+      </div>
+      <div class="panel panel-4">
+        <span class="panel-label">$5</span>
+        <p>Admission at the door</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- UPCOMING SHOWS STRIP -->
+  <section class="shows-strip">
+    <div class="strip-label">Upcoming Shows</div>
+    <div class="strip-items">
+      <div class="strip-item">
+        <span class="strip-date">May 10</span>
+        <span class="strip-loc">Clifton, NJ</span>
+        <a href="clifton.html" class="strip-link">Details →</a>
+      </div>
+      <div class="strip-divider">|</div>
+      <div class="strip-item">
+        <span class="strip-date">TBA</span>
+        <span class="strip-loc">Wayne, NJ</span>
+        <a href="wayne.html" class="strip-link">Details →</a>
+      </div>
+      <div class="strip-divider">|</div>
+      <div class="strip-item">
+        <span class="strip-date">TBA</span>
+        <span class="strip-loc">Old Bridge, NJ</span>
+        <a href="oldbridge.html" class="strip-link">Details →</a>
+      </div>
+      <div class="strip-divider">|</div>
+      <div class="strip-item">
+        <span class="strip-date">TBA</span>
+        <span class="strip-loc">Kubert School</span>
+        <a href="kubert.html" class="strip-link">Details →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section">
+    <div class="about-inner">
+      <div class="about-text">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">NJ's Longest-Running<br>Comic Convention</h2>
+        <p>Pug Productions started presenting monthly comic book conventions in <strong>November 1991</strong> and hasn't missed a month since. We've hosted over <strong>700 shows</strong> — and we're still counting. Nobody in our area, and quite likely the country, comes close.</p>
+        <p>Our primary goal has always been simple: <em>comic books should be fun.</em> Whether you're a lifelong collector or bringing your kids for the first time, every show is built for you.</p>
+        <a href="customers.html" class="btn btn-primary" style="margin-top:1.5rem;">Visitor Info</a>
+      </div>
+      <div class="about-stats">
+        <div class="stat-box">
+          <span class="stat-num">700+</span>
+          <span class="stat-label">Shows Hosted</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">33</span>
+          <span class="stat-label">Years Running</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">4</span>
+          <span class="stat-label">NJ Locations</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">$5</span>
+          <span class="stat-label">Door Admission</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWS GRID -->
+  <section class="shows-grid-section">
+    <div class="container">
+      <div class="section-tag">Our Locations</div>
+      <h2 class="section-title">Find a Show Near You</h2>
+      <div class="shows-grid">
+
+        <a href="clifton.html" class="show-card show-card--clifton">
+          <div class="show-card-header">
+            <span class="show-card-city">Clifton</span>
+            <span class="show-card-state">NJ</span>
+          </div>
+          <div class="show-card-body">
+            <p class="show-card-venue">Clifton Rec Center<br>1232 Main Ave</p>
+            <p class="show-card-time">10:00 AM – 3:00 PM</p>
+            <p class="show-card-next">Next: <strong>May 10, 2026</strong></p>
+          </div>
+          <div class="show-card-footer">View Details →</div>
+        </a>
+
+        <a href="wayne.html" class="show-card show-card--wayne">
+          <div class="show-card-header">
+            <span class="show-card-city">Wayne</span>
+            <span class="show-card-state">NJ</span>
+          </div>
+          <div class="show-card-body">
+            <p class="show-card-venue">Location TBA</p>
+            <p class="show-card-time">10:00 AM – 3:00 PM</p>
+            <p class="show-card-next">Dates: <strong>TBA</strong></p>
+          </div>
+          <div class="show-card-footer">View Details →</div>
+        </a>
+
+        <a href="oldbridge.html" class="show-card show-card--oldbridge">
+          <div class="show-card-header">
+            <span class="show-card-city">Old Bridge</span>
+            <span class="show-card-state">NJ</span>
+          </div>
+          <div class="show-card-body">
+            <p class="show-card-venue">Location TBA</p>
+            <p class="show-card-time">10:00 AM – 3:00 PM</p>
+            <p class="show-card-next">Dates: <strong>TBA</strong></p>
+          </div>
+          <div class="show-card-footer">View Details →</div>
+        </a>
+
+        <a href="kubert.html" class="show-card show-card--kubert">
+          <div class="show-card-header">
+            <span class="show-card-city">Kubert</span>
+            <span class="show-card-state">School · Dover NJ</span>
+          </div>
+          <div class="show-card-body">
+            <p class="show-card-venue">The Joe Kubert School</p>
+            <p class="show-card-time">10:00 AM – 3:00 PM</p>
+            <p class="show-card-next">NEW SHOW — <strong>Dates TBA</strong></p>
+          </div>
+          <div class="show-card-footer">View Details →</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT TO EXPECT -->
+  <section class="expect-section">
+    <div class="container">
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Everything a Comic Fan Needs</h2>
+      <div class="expect-grid">
+        <div class="expect-item">
+          <div class="expect-icon">📚</div>
+          <h3>Back Issues & New Releases</h3>
+          <p>From the latest issues to rare vintage back issues. Marvel, DC, Image, Dark Horse, Valiant, IDW, Archie, Boom!, and more.</p>
+        </div>
+        <div class="expect-item">
+          <div class="expect-icon">🎨</div>
+          <h3>Original Art & Collectibles</h3>
+          <p>Original comic book art, rare variant editions, action figures, collectible cards, and much more from our rotating dealer lineup.</p>
+        </div>
+        <div class="expect-item">
+          <div class="expect-icon">🔨</div>
+          <h3>No-Minimum Auctions</h3>
+          <p>Live "no minimum bid" auctions at every show. Buyers get real bargains and feel like a part of the action.</p>
+        </div>
+        <div class="expect-item">
+          <div class="expect-icon">👨‍👩‍👧</div>
+          <h3>Family Friendly</h3>
+          <p>Our shows are appropriate for all ages. Bring the kids — your favorite comic book characters wear spandex all year long.</p>
+        </div>
+        <div class="expect-item">
+          <div class="expect-icon">💰</div>
+          <h3>Sell Your Collection</h3>
+          <p>Have comics to sell? Our dealers are always looking. Contact us to connect with the right buyers in the room.</p>
+        </div>
+        <div class="expect-item">
+          <div class="expect-icon">🎤</div>
+          <h3>Guest Artists & Creators</h3>
+          <p>Past guests include Fernando Ruiz, Chris Eliopoulos, Buddy Scalera, Don Heck, and many more industry legends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEALER CTA -->
+  <section class="dealer-cta">
+    <div class="container">
+      <div class="dealer-cta-inner">
+        <div class="dealer-cta-text">
+          <h2>Are You a Dealer?</h2>
+          <p>Reserve your table at any of our four locations. Clifton and Wayne tables start at $90. Creators and publishers set up at no charge — space permitting.</p>
+        </div>
+        <a href="dealers.html" class="btn btn-primary btn-lg">Reserve a Table →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Contact Pug Productions</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <a href="tel:2012475091">201.247.5091</a>
+              <small>8:00 AM – 10:00 PM daily</small>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:pugprdctns@aol.com">pugprdctns@aol.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Mailing Address</strong>
+              <span>Pug Productions / John Paul<br>10 Cross St, Suite 1<br>Montclair, NJ 07042</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <h3>Send a Message</h3>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+          <select>
+            <option value="">I'm a... (optional)</option>
+            <option>Visitor / Fan</option>
+            <option>Dealer looking for a table</option>
+            <option>Artist / Creator</option>
+            <option>Press / Media</option>
+          </select>
+          <textarea placeholder="Your message..." rows="4" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <div class="form-success" id="formSuccess">✅ Thanks! We'll be in touch soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">NJComicShows</div>
+          <p>Pug Productions has been running NJ's best comic book shows since 1991. Over 700 shows and counting.</p>
+        </div>
+        <div class="footer-links">
+          <strong>Shows</strong>
+          <a href="clifton.html">Clifton</a>
+          <a href="wayne.html">Wayne</a>
+          <a href="oldbridge.html">Old Bridge</a>
+          <a href="kubert.html">Kubert School</a>
+        </div>
+        <div class="footer-links">
+          <strong>Info</strong>
+          <a href="dealers.html">Dealer Info</a>
+          <a href="customers.html">Visitor Info</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Pug Productions · NJ Comic Book Shows</span>
+        <span>Made with ❤️ for comic fans everywhere</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
